@@ -1,0 +1,106 @@
+<input type="text" onkeyup="check(event)" id="content">
+
+<div>
+    <h1>One</h1>
+    <h1>Two</h1>
+    <h1>Three</h1>
+    <h1>Four</h1>
+    <h1>Five</h1>
+</div>
+
+
+<script>
+    // var enteredText = ""
+    // var container = document.querySelector("div") // Div and h1
+    // var elements = container.querySelectorAll("h1") // All h1 in Nodelist 
+
+    // console.log(elements[0].textContent)
+
+    // for(var i = 0; i < elements.length; i++){
+    //     console.log(elements[i].textContent)
+    // }
+
+    // var fruit = "three"
+    // // console.log(fruit.indexOf("e"))
+    // console.log(fruit.indexOf("e"))
+
+    // function check(event){
+    //     enteredText = event.target.value
+
+    //     for(var i = 0; i < elements.length; i++){
+    //         if(elements[i].textContent.toLowerCase().indexOf(enteredText.toLowerCase()) < 0){
+    //             elements[i].style.display = "none"
+    //         }
+    //         else{
+    //             elements[i].style.display = "block"
+    //         }
+    //     }
+    // }
+
+
+    // function check() {
+    //     var inputValue = document.getElementById("content")
+    //     enteredText = inputValue.value
+
+    //     for(var i = 0; i < elements.length; i++){
+    //         if(elements[i].textContent.toLowerCase().includes(enteredText.toLowerCase())){
+    //             elements[i].style.display = "block"
+    //         }
+    //         else{
+    //             elements[i].style.display = "none"
+    //         }
+    //     }
+    // }
+
+
+
+    // function check(){
+    //     var inputValue = document.getElementById("content").value
+    //     enteredText = inputValue
+    // }
+</script>
+
+
+<!-- BRAINSTORM 31/10/2026 -->
+<script>
+    var enteredText = ""
+    var container = document.querySelector("div")
+    var elements = container.querySelectorAll("h1")
+    
+    // console.log(elements)
+
+    // for(var i = 0; i < elements.length; i++){
+    //     console.log(elements[i].textContent)
+    // }
+
+    // var fruit = "Mango"
+    // console.log(fruit.indexOf("g"))
+
+    // function check(event){
+    //     enteredText = event.target.value
+
+    //     for(var i = 0; i < elements.length; i++){
+    //         if(elements[i].textContent.toLowerCase().indexOf(enteredText.toLowerCase()) < 0){
+    //             elements[i].style.display = "none"
+    //         }
+    //         else{
+    //             elements[i].style.display = "block"
+    //         }
+    //     }
+    // }
+
+    function check(){
+        var inputValue = document.getElementById("content")
+        enteredText = inputValue.value
+
+        for(var i = 0; i < elements.length; i++){
+            if(elements[i].textContent.toLowerCase().includes(enteredText.toLowerCase())){
+                elements[i].style.display = "block"
+            }
+            else{
+                elements[i].style.display = "none"
+            }
+        }
+    }
+
+</script>
